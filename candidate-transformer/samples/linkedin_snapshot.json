@@ -1,0 +1,90 @@
+[
+  {
+    "firstName": "Maya",
+    "lastName": "Patel",
+    "headline": "ML engineer building ranking systems",
+    "location": {"city": "San Francisco", "country": "United States"},
+    "email": "maya.patel@example.com",
+    "phoneNumbers": ["+1 415-555-0198"],
+    "skills": ["Machine Learning", "Python", "Deep Learning", "TensorFlow"],
+    "positions": [
+      {
+        "company": "Acme Research",
+        "title": "Senior ML Engineer",
+        "start": "January 2020",
+        "end": "Present",
+        "summary": "Built candidate matching models and feature pipelines."
+      }
+    ],
+    "educations": [
+      {"institution": "Stanford University", "degree": "MS", "field": "Computer Science", "end_year": "2019"}
+    ]
+  },
+  {
+    "firstName": "Jordan",
+    "lastName": "Lee",
+    "headline": "Frontend engineer focused on design systems",
+    "location": {"city": "New York", "country": "US"},
+    "email": "jordan.lee@example.com",
+    "phoneNumbers": ["212-555-0142"],
+    "skills": ["JavaScript", "React", "TypeScript", "Accessibility"],
+    "positions": [
+      {
+        "company": "BrightApps",
+        "title": "Frontend Engineer",
+        "start": "Jul 2021",
+        "end": null,
+        "summary": "Maintains a component platform used by product teams."
+      }
+    ],
+    "educations": [
+      {"institution": "NYU", "degree": "BS", "field": "Information Systems", "end_year": "2020"}
+    ]
+  },
+  {
+    "firstName": "Priya",
+    "lastName": "Nair",
+    "headline": "Data scientist turning product data into decisions",
+    "location": {"city": "Bengaluru", "country": "India"},
+    "email": "priya.nair@example.com",
+    "phoneNumbers": ["9876543210"],
+    "skills": ["ML", "Python", "Pandas", "Experimentation"],
+    "positions": [
+      {
+        "company": "DataWorks",
+        "title": "Data Scientist",
+        "start": "2019-08-01",
+        "end": "2023-12",
+        "summary": "Owned experimentation analysis and forecasting models."
+      }
+    ],
+    "educations": [
+      {"institution": "IISc", "degree": "MTech", "field": "Data Science", "end_year": "2019"}
+    ]
+  },
+  {
+    "firstName": "Sam",
+    "lastName": "Rivera",
+    "headline": "Backend engineer for high-volume APIs",
+    "location": {"city": "Austin", "country": "US"},
+    "email": "sam.rivera@example.com",
+    "phoneNumbers": [],
+    "skills": ["Python", "FastAPI", "PostgreSQL"],
+    "positions": [
+      {
+        "company": "Lone Star Systems",
+        "title": "Backend Engineer",
+        "start": "2022-02",
+        "end": null,
+        "summary": "Builds API services and data ingestion jobs."
+      }
+    ],
+    "educations": []
+  },
+  {
+    "url": "https://linkedin.example.com/in/alexkim",
+    "email": "alex.kim@example.com",
+    "blocked": true,
+    "error": "profile_unavailable"
+  }
+]

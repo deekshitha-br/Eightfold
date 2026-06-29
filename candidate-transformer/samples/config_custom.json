@@ -1,0 +1,12 @@
+{
+  "fields": [
+    {"path": "full_name"},
+    {"path": "emails[0]", "as": "primary_email"},
+    {"path": "phones[0]", "as": "primary_phone_e164"},
+    {"path": "skills[].name", "as": "skill_names"},
+    {"path": "overall_confidence"}
+  ],
+  "include_provenance": false,
+  "include_confidence": true,
+  "on_missing": "null"
+}

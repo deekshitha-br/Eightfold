@@ -1,0 +1,6 @@
+name,email,phone,current_company,title,location,skills,linkedin_url,start_date
+Maya Patel,maya.patel@example.com,(415) 555-0198,Acme AI,Machine Learning Engineer,"San Francisco, CA, US","Python; ML; TensorFlow; SQL",https://linkedin.example.com/in/mayapatel,Jan 2020
+Jordan Lee,jordan.lee@example.com,,BrightApps,Frontend Engineer,"New York, NY, US","JS; React.js; TypeScript; CSS",https://linkedin.example.com/in/jordanlee,2021/07
+Priya Nair,priya.nair@example.com,+91 98765 43210,DataWorks,Data Scientist,"Bengaluru, Karnataka, IN","Python; Machine Learning; Pandas; Statistics",https://linkedin.example.com/in/priyanair,not-a-date
+Alex Kim,alex.kim@example.com,020 7946 0958,CloudNine,DevOps Engineer,"London, England, GB","AWS; Kubernetes; CI/CD; Python",https://linkedin.example.com/in/alexkim,Mar 2019
+Malformed Only,malformed@example.com
